@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GYM FREAK</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo-area">
+        <div class="logo-text">GYM FREAK</div>
+    </div>
+
+    <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact Us</a>
+    </nav>
+
+    <div class="right-side">
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+        <a href="#register" class="btn-register">Register</a>
+    </div>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>Welcome to <span>GYM FREAK</span></h1>
+        <p>Transform your body with expert trainers and world-class equipment.</p>
+        <a href="#register" class="hero-btn">Join Now</a>
+    </div>
+</section>
+
+<section id="services" class="section services-section">
+    <h2>Our Services</h2>
+    <p class="section-subtitle">We offer a complete fitness experience</p>
+
+    <div class="services-grid">
+        <div class="service-card"><h3>Strength Training</h3><p>Build muscles with guided workouts.</p></div>
+        <div class="service-card"><h3>Personal Training</h3><p>One-on-one coaching sessions.</p></div>
+        <div class="service-card"><h3>Zumba</h3><p>Fun dance workouts for fat loss.</p></div>
+        <div class="service-card"><h3>Cardio</h3><p>Boost stamina with high-intensity training.</p></div>
+        <div class="service-card"><h3>Cafeteria</h3><p>Protein shakes and healthy meals.</p></div>
+        <div class="service-card"><h3>Sauna Bath</h3><p>Detox and relax with premium sauna.</p></div>
+    </div>
+</section>
+
+<section id="about" class="section about-section">
+    <h2>About GYM FREAK</h2>
+    <p>GYM FREAK offers modern equipment and certified trainers for your fitness transformation.</p>
+</section>
+
+<section id="register" class="section register-section">
+    <h2>Register Now</h2>
+    <p class="section-subtitle">Become a member today</p>
+
+    <form class="register-form">
+        <div class="form-group"><label for="name">Name</label><input id="name" required></div>
+        <div class="form-group"><label for="phone">Phone</label><input id="phone" required></div>
+        <div class="form-group"><label for="email">Email</label><input id="email" required></div>
+        <div class="form-group">
+            <label for="plan">Plan</label>
+            <select id="plan" required>
+                <option value="">Choose</option>
+                <option>Monthly</option>
+                <option>Quarterly</option>
+                <option>Half-Yearly</option>
+                <option>Yearly</option>
+            </select>
+        </div>
+        <button class="hero-btn">Submit</button>
+    </form>
+</section>
+
+<section id="contact" class="section contact-section">
+    <h2>Contact Us</h2>
+
+    <div class="contact-wrapper">
+        <div class="contact-info">
+            <h3>Address</h3>
+            <p>Near Your College, City, India</p>
+        </div>
+
+        <form class="contact-form">
+            <div class="form-group"><label>Your Name</label><input id="cname" required></div>
+            <div class="form-group"><label>Message</label><textarea id="cmsg" required></textarea></div>
+            <button class="hero-btn">Send</button>
+        </form>
+    </div>
+</section>
+
+<footer class="footer">
+    &copy; 2025 GYM FREAK. All Rights Reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
