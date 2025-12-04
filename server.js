@@ -81,6 +81,10 @@ app.get('/api/contacts', async (req, res) => {
   const arr = await readJson(file);
   res.json(arr);
 });
+// Serve Admin Dashboard Page
+app.get('/admin', (req, res) => {
+    res.sendFile(path.join(__dirname, 'public', 'admin.html'));
+});
 
 // fallback: serve index.html for any other route (SPA-friendly)
 app.get('*', (req, res) => {

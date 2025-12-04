@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard - GYM FREAK</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<header class="header">
+    <h2>GYM FREAK</h2>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/#about">About</a>
+        <a href="/#services">Services</a>
+        <a href="/#contact">Contact Us</a>
+        <a href="/admin">Admin</a>
+    </nav>
+</header>
+
+<section class="admin-section">
+    <h1>Admin Dashboard</h1>
+    <p>View all registrations and contact messages submitted on GYM FREAK</p>
+    
+    <h2>Registrations</h2>
+    <table id="registrations-table" border="1">
+        <thead>
+            <tr>
+                <th>Full Name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Plan</th>
+                <th>Registered At</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <h2>Contact Messages</h2>
+    <table id="contacts-table" border="1">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Message</th>
+                <th>Sent At</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</section>
+
+<footer>
+    <p>© 2025 GYM FREAK | Admin Dashboard</p>
+</footer>
+
+<!-- 👇 IMPORTANT — JavaScript linking -->
+<script src="admin.js"></script>
+
+</body>
+</html>
